@@ -1,0 +1,61 @@
+{
+  "poll_interval_minutes": 5,
+
+  "notifications": {
+    "email": {
+      "enabled": false,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "username": "you@gmail.com",
+      "password": "your-app-password",
+      "from_addr": "you@gmail.com",
+      "to_addrs": ["you@gmail.com"]
+    },
+    "twilio": {
+      "enabled": false,
+      "account_sid": "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "auth_token": "your-auth-token",
+      "from_number": "+15551234567",
+      "to_numbers": ["+15559876543"]
+    },
+    "ntfy": {
+      "enabled": false,
+      "topic": "my-campsite-alerts",
+      "server": "https://ntfy.sh",
+      "token": null
+    }
+  },
+
+  "searches": [
+    {
+      "name": "Yosemite Summer Trip",
+      "campground_id": "232447",
+      "start_date": "2026-07-01",
+      "end_date": "2026-07-05",
+      "filters": {
+        "type_of_use": "Overnight",
+        "campsite_type": null,
+        "min_vehicle_length": null,
+        "loop": null,
+        "min_num_people": null,
+        "max_num_people": null,
+        "campsite_ids": null
+      }
+    },
+    {
+      "name": "RV trip to Yellowstone",
+      "campground_id": "232464",
+      "start_date": "2026-08-10",
+      "end_date": "2026-08-15",
+      "filters": {
+        "type_of_use": "Overnight",
+        "campsite_type": "STANDARD NONELECTRIC",
+        "min_vehicle_length": 25,
+        "loop": null,
+        "min_num_people": null,
+        "max_num_people": null,
+        "campsite_ids": null
+      }
+    }
+  ]
+}

@@ -1,13 +1,3 @@
-# campsite-checker
-
-## SMS Opt-In Policy
-
-Users opt in to SMS alerts by enabling notifications within the app after configuring a campsite search.
-
-Messages are only sent based on user-defined criteria and are strictly transactional.
-
-Users can disable alerts at any time to stop receiving messages.
-
 # Recreation.gov Campsite Availability Checker
 
 A Python app that monitors recreation.gov for campsite availability and sends notifications via Email, SMS (Twilio), and/or push notifications (ntfy) when openings match your criteria.
@@ -185,4 +175,3 @@ sudo systemctl start campsite-checker
 - Be respectful with polling intervals; 5 minutes is a good default
 - The deduplication cache resets when you restart the app
 - Dates in the config use `YYYY-MM-DD` format
-
